@@ -1,2 +1,3 @@
 # index-demo
-This is first chapter in git and github
+This is first chapter in git and (github)
+
